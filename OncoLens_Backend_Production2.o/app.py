@@ -31,7 +31,7 @@ def analyze_mutations_route():
     file.save(path)
     results = analyze_vcf(path)
     return jsonify(results)
-
+# hello
 @app.route('/predict-treatment', methods=['POST'])
 def predict_treatment_route():
     if not request.is_json:
